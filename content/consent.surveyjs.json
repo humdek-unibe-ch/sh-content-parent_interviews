@@ -1,0 +1,62 @@
+{
+  "title": {
+    "default": "Parent interview – Consent",
+    "de": "Elterninterview – Einverständnis"
+  },
+  "locale": "de",
+  "showQuestionNumbers": "off",
+  "widthMode": "responsive",
+  "completeText": "Weiter zur Terminwahl",
+  "pages": [
+    {
+      "name": "consent_page",
+      "elements": [
+        {
+          "type": "html",
+          "name": "study_info",
+          "html": "<div class=\"pi-intro\"><h3>[Platzhalter] Studieninformation</h3><p>[Platzhalter] Worum es in der Studie geht, wie das Interview abläuft (online, nur Ton, 30–45 Minuten), was mit den Daten geschieht und dass die Teilnahme freiwillig ist.</p></div>"
+        },
+        {
+          "type": "boolean",
+          "name": "consent",
+          "title": "[Platzhalter] Ich habe die Informationen gelesen und bin mit der Teilnahme einverstanden.",
+          "isRequired": true,
+          "validators": [
+            {
+              "type": "expression",
+              "expression": "{consent} = true",
+              "text": "Ohne Ihr Einverständnis ist keine Teilnahme möglich."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "name": "email",
+          "title": "E-Mail-Adresse",
+          "description": "An diese Adresse senden wir die Terminbestätigung und eine Erinnerung.",
+          "inputType": "email",
+          "autocomplete": "email",
+          "isRequired": true,
+          "validators": [
+            { "type": "email", "text": "Bitte geben Sie eine gültige E-Mail-Adresse ein." }
+          ]
+        },
+        {
+          "type": "text",
+          "name": "email_confirm",
+          "title": "E-Mail-Adresse wiederholen",
+          "inputType": "email",
+          "autocomplete": "email",
+          "isRequired": true,
+          "validators": [
+            {
+              "type": "expression",
+              "expression": "{email_confirm} = {email}",
+              "text": "Die beiden E-Mail-Adressen stimmen nicht überein."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

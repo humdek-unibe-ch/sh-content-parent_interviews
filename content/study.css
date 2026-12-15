@@ -1,0 +1,45 @@
+/* Parent interviews: consent and booking pages. Sections carry `pi-survey`.
+   The survey background fills the page below the header; the questions
+   keep a readable column. */
+.pi-survey {
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.pi-survey > .selfHelp-survey-js,
+.pi-survey .sd-root-modern {
+    flex: 1 0 auto;
+}
+
+.pi-survey > .selfHelp-survey-js {
+    display: flex;
+    flex-direction: column;
+}
+
+.pi-survey .sd-container-modern {
+    width: 100%;
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 1.5rem 1rem 3rem;
+}
+
+.pi-intro h3,
+.pi-done h3 {
+    font-size: 1.375rem;
+    font-weight: 600;
+    margin: 0 0 0.75rem;
+}
+
+.pi-intro p,
+.pi-done p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0 0 0.75rem;
+    white-space: normal;
+}
+
+.pi-done {
+    padding: 1rem 1.5rem;
+    text-align: left;
+}

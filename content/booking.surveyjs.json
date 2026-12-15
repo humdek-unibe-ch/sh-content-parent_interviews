@@ -1,0 +1,42 @@
+{
+  "title": {
+    "default": "Parent interview – Booking",
+    "de": "Elterninterview – Termin"
+  },
+  "locale": "de",
+  "showQuestionNumbers": "off",
+  "widthMode": "responsive",
+  "completeText": "Termin buchen",
+  "completedHtml": "<div class=\"pi-done\"><h3>Vielen Dank!</h3><p>Ihr Termin ist gebucht. Sie erhalten gleich eine Bestätigung per E-Mail und einen Tag vor dem Interview eine Erinnerung mit dem Link zum Gespräch.</p><p>[Platzhalter] Für eine Änderung oder Absage wenden Sie sich bitte an das Studienteam.</p></div>",
+  "pages": [
+    {
+      "name": "booking_page",
+      "elements": [
+        {
+          "type": "html",
+          "name": "booking_info",
+          "html": "<div class=\"pi-intro\"><h3>Termin wählen</h3><p>[Platzhalter] Das Interview findet online statt, nur mit Ton, und dauert 30–45 Minuten. Alle Zeiten in Schweizer Zeit.</p></div>"
+        },
+        {
+          "type": "bookingslot",
+          "name": "interview_slot",
+          "title": "Bitte wählen Sie einen Termin",
+          "isRequired": true,
+          "slotStartDate": "2027-01-11",
+          "slotEndDate": "2027-03-26",
+          "slotWeekdays": [1, 2, 3, 4, 5],
+          "slotTimes": "09:00-12:00, 13:00-17:00",
+          "slotDurationMinutes": 45,
+          "slotBreakMinutes": 15,
+          "slotMinNoticeHours": 48,
+          "slotTimeZone": "Europe/Zurich",
+          "reminderHoursBefore": 24,
+          "gateSurvey": "Interview_Consent",
+          "gateKey": "extra_param_sid",
+          "gateRequired": "consent, email",
+          "gateCopy": "email"
+        }
+      ]
+    }
+  ]
+}
